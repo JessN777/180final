@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "labsplat"
+version = "0.1.0"
+description = "Recordings from any camera -> COLMAP maps -> Gaussian splats in one shared frame"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "scipy",
+  "opencv-python",
+  "pyyaml",
+  "pillow",
+]
+
+[project.optional-dependencies]
+# Training / rendering stack. Install torch 2.1.2+cu118 first (see README).
+splat = ["nerfstudio==1.1.5", "gsplat==1.4.0", "plyfile", "open3d"]
+# optional input formats (only imported when that format is used)
+realsense = ["pyrealsense2"]
+kinect = ["pyk4a"]                 # also needs the Azure Kinect SDK
+heic = ["pillow-heif"]
+record3d = ["pyliblzfse"]
+portable = ["psutil"]              # process/RAM queries on macOS and Windows
+# ZED: install the ZED SDK, which ships the pyzed package
+test = ["pytest"]
+
+[project.scripts]
+labsplat = "labsplat.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["labsplat*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
