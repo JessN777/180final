@@ -82,7 +82,7 @@ A CUDA-enabled COLMAP build is much faster for feature extraction and matching. 
    ffmpeg -version
    ffprobe -version
    mkdir -p "$HOME/src"
-   git clone https://github.com/JessN777/splat.git "$HOME/src/splat"
+   git clone https://github.com/JessN777/180final.git "$HOME/src/splat"
    cd "$HOME/src/splat"
 
    conda create -n labsplat python=3.10 pip -y

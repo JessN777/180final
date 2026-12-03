@@ -2,6 +2,20 @@
 
 The source is a nerfstudio splatfacto Gaussian export. It has **no real-world scale**: all coordinates and length thresholds use arbitrary splat units.
 
+## Get the project
+
+Install Git with Git LFS first. Playing a prepared build needs Python 3.10+ and a WebGL2 browser. A first build from the repository also needs Node.js 20.19+ or 22.12+ and npm.
+
+```bash
+git lfs install
+git clone https://github.com/JessN777/180final.git
+cd 180final
+git lfs pull
+cd prophunt
+```
+
+On Windows, double-click `StartPrototype.cmd` in this folder. On other platforms, run `python run_game.py`. The first launch installs the pinned browser dependencies and builds the game if needed. Keep the server terminal open while playing. A GitHub source ZIP can contain LFS pointers, so cloning with Git LFS is the supported route for getting the assets.
+
 ## Start the browser prototype
 
 Double-click `StartPrototype.cmd` on Windows, or run `python run_game.py` from this directory. Keep the server window open while playing. The launcher opens the local browser game and builds it on first use when necessary; a first build requires Node.js and npm. A prepared production build is available in the local working copy.
