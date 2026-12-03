@@ -1,0 +1,25 @@
+{
+  "source_sha256": "4a6f469edeb04df9b5de1df773e11426169538f7d616fa223a1f4f0ad3402e76",
+  "source_gaussians": 244448,
+  "partition_plys_checked": 38,
+  "partition_disjoint_and_complete": true,
+  "records_byte_identical": true,
+  "preview_records_checked": 181192,
+  "automated_tests": {
+    "javascript": 8,
+    "python": 4,
+    "failures": 0
+  },
+  "browser_checks": [
+    "rendering",
+    "movement",
+    "jump",
+    "pickup",
+    "throw",
+    "morph",
+    "orientation",
+    "custom extraction",
+    "production build"
+  ],
+  "semantic_models_run": false
+}

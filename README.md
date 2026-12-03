@@ -1,5 +1,7 @@
 # labsplat
 
+For the playable browser prototype, extracted Gaussian assets, and launch instructions, see [PropHunt](prophunt/).
+
 `labsplat` turns recordings of a space into Gaussian splats that you can explore in a 3D viewer. One base walkthrough produces the base splat and defines the shared coordinate frame. Each short clip produces its own splat, placed into that frame using the scene it shares with the base. Load the base and aligned clip splats together to see them in their recorded positions. This tutorial uses RGB-D recordings with depth aligned to colour; additional input formats are described below.
 
 ## Command summary

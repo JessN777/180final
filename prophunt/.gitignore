@@ -1,0 +1,9 @@
+__pycache__/
+.mplconfig/
+outputs/.mplconfig/
+*.partial
+*.tmp
+game/node_modules/
+game/dist/
+.pytest_cache/
+proposal-review/

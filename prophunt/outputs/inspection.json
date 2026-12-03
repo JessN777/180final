@@ -1,0 +1,294 @@
+{
+  "input": "splat.ply",
+  "bytes": 60624697,
+  "md5": "84e9938b60060dd7d03827b81307e980",
+  "sha256": "4a6f469edeb04df9b5de1df773e11426169538f7d616fa223a1f4f0ad3402e76",
+  "gaussians": 244448,
+  "properties": [
+    "x",
+    "y",
+    "z",
+    "nx",
+    "ny",
+    "nz",
+    "f_dc_0",
+    "f_dc_1",
+    "f_dc_2",
+    "f_rest_0",
+    "f_rest_1",
+    "f_rest_2",
+    "f_rest_3",
+    "f_rest_4",
+    "f_rest_5",
+    "f_rest_6",
+    "f_rest_7",
+    "f_rest_8",
+    "f_rest_9",
+    "f_rest_10",
+    "f_rest_11",
+    "f_rest_12",
+    "f_rest_13",
+    "f_rest_14",
+    "f_rest_15",
+    "f_rest_16",
+    "f_rest_17",
+    "f_rest_18",
+    "f_rest_19",
+    "f_rest_20",
+    "f_rest_21",
+    "f_rest_22",
+    "f_rest_23",
+    "f_rest_24",
+    "f_rest_25",
+    "f_rest_26",
+    "f_rest_27",
+    "f_rest_28",
+    "f_rest_29",
+    "f_rest_30",
+    "f_rest_31",
+    "f_rest_32",
+    "f_rest_33",
+    "f_rest_34",
+    "f_rest_35",
+    "f_rest_36",
+    "f_rest_37",
+    "f_rest_38",
+    "f_rest_39",
+    "f_rest_40",
+    "f_rest_41",
+    "f_rest_42",
+    "f_rest_43",
+    "f_rest_44",
+    "opacity",
+    "scale_0",
+    "scale_1",
+    "scale_2",
+    "rot_0",
+    "rot_1",
+    "rot_2",
+    "rot_3"
+  ],
+  "format": "binary_little_endian",
+  "bytes_per_gaussian": 248,
+  "sh_degree": 3,
+  "units": "arbitrary; no real-world scale",
+  "up_axis_from_header": "z",
+  "quantiles": [
+    0,
+    0.005,
+    0.01,
+    0.05,
+    0.25,
+    0.5,
+    0.75,
+    0.95,
+    0.99,
+    0.995,
+    1
+  ],
+  "xyz_quantiles": [
+    [
+      -73.8429183959961,
+      -12.745654106140137,
+      -46.457584381103516
+    ],
+    [
+      -69.56175045013428,
+      -5.589234924316406,
+      -38.82653190612793
+    ],
+    [
+      -0.7362642192840575,
+      -3.9796049594879146,
+      -0.8383598983287811
+    ],
+    [
+      -0.33806343376636505,
+      -0.666753277182579,
+      -0.541460034251213
+    ],
+    [
+      -0.2911451831459999,
+      0.05746769346296787,
+      -0.513080283999443
+    ],
+    [
+      0.006992599926888943,
+      0.18302344530820847,
+      -0.2763225585222244
+    ],
+    [
+      0.10910948365926743,
+      0.22384485602378845,
+      0.4050816670060158
+    ],
+    [
+      0.5662885874509809,
+      0.2888136938214302,
+      1.422821897268294
+    ],
+    [
+      1.1901699686050413,
+      0.5505889368057251,
+      3.964044661521911
+    ],
+    [
+      1.5754287207126478,
+      0.6994042035937268,
+      5.153913414478294
+    ],
+    [
+      58.157691955566406,
+      77.72300720214844,
+      9.42470932006836
+    ]
+  ],
+  "opacity_quantiles": [
+    0.003921702054047623,
+    0.0042075690604683365,
+    0.0049742568263429,
+    0.021662682105441818,
+    0.1999999993905106,
+    0.6272915165344269,
+    0.9976069682093055,
+    0.999947790708619,
+    0.99999873484565,
+    0.9999999413049891,
+    0.9999999861578388
+  ],
+  "linear_scale_quantiles": [
+    [
+      2.2380419922441682e-07,
+      2.851407268722672e-09,
+      1.817024254312299e-08
+    ],
+    [
+      3.0119566704660884e-05,
+      4.792231693148983e-06,
+      9.795812431407664e-06
+    ],
+    [
+      3.9526624697551725e-05,
+      1.0980680405418461e-05,
+      1.8788490818660004e-05
+    ],
+    [
+      7.797714699605296e-05,
+      8.091415636756181e-05,
+      9.501277394019792e-05
+    ],
+    [
+      0.0003047342331227485,
+      0.00029126895180476013,
+      0.00035156122888379686
+    ],
+    [
+      0.0008407518969462346,
+      0.000799354715857586,
+      0.0008943311369939088
+    ],
+    [
+      0.002520382621893379,
+      0.002412761970361687,
+      0.0023169315915901032
+    ],
+    [
+      0.014517643764415626,
+      0.013041714749213255,
+      0.010293510199762629
+    ],
+    [
+      0.08890817757761273,
+      0.11339075178257675,
+      0.07597629040874104
+    ],
+    [
+      0.14861188955131668,
+      0.21579666157140007,
+      0.17814833500096253
+    ],
+    [
+      9.752382329785469,
+      18.087817365454967,
+      21.862947943037728
+    ]
+  ],
+  "quaternion_norm_quantiles": [
+    0.6215222477912903,
+    0.8006061109900474,
+    0.8300560581684112,
+    0.911347696185112,
+    1.0258748829364777,
+    1.1030585169792175,
+    1.1950103640556335,
+    1.3753437936305999,
+    1.556491276025772,
+    1.6387287509441366,
+    2.6158080101013184
+  ],
+  "nonfinite_values_by_property": {
+    "x": 0,
+    "y": 0,
+    "z": 0,
+    "nx": 0,
+    "ny": 0,
+    "nz": 0,
+    "f_dc_0": 0,
+    "f_dc_1": 0,
+    "f_dc_2": 0,
+    "f_rest_0": 0,
+    "f_rest_1": 0,
+    "f_rest_2": 0,
+    "f_rest_3": 0,
+    "f_rest_4": 0,
+    "f_rest_5": 0,
+    "f_rest_6": 0,
+    "f_rest_7": 0,
+    "f_rest_8": 0,
+    "f_rest_9": 0,
+    "f_rest_10": 0,
+    "f_rest_11": 0,
+    "f_rest_12": 0,
+    "f_rest_13": 0,
+    "f_rest_14": 0,
+    "f_rest_15": 0,
+    "f_rest_16": 0,
+    "f_rest_17": 0,
+    "f_rest_18": 0,
+    "f_rest_19": 0,
+    "f_rest_20": 0,
+    "f_rest_21": 0,
+    "f_rest_22": 0,
+    "f_rest_23": 0,
+    "f_rest_24": 0,
+    "f_rest_25": 0,
+    "f_rest_26": 0,
+    "f_rest_27": 0,
+    "f_rest_28": 0,
+    "f_rest_29": 0,
+    "f_rest_30": 0,
+    "f_rest_31": 0,
+    "f_rest_32": 0,
+    "f_rest_33": 0,
+    "f_rest_34": 0,
+    "f_rest_35": 0,
+    "f_rest_36": 0,
+    "f_rest_37": 0,
+    "f_rest_38": 0,
+    "f_rest_39": 0,
+    "f_rest_40": 0,
+    "f_rest_41": 0,
+    "f_rest_42": 0,
+    "f_rest_43": 0,
+    "f_rest_44": 0,
+    "opacity": 0,
+    "scale_0": 0,
+    "scale_1": 0,
+    "scale_2": 0,
+    "rot_0": 0,
+    "rot_1": 0,
+    "rot_2": 0,
+    "rot_3": 0
+  },
+  "header": "ply\nformat binary_little_endian 1.0\ncomment Generated by Nerstudio 1.1.5\ncomment Vertical Axis: z\nelement vertex 244448\nproperty float x\nproperty float y\nproperty float z\nproperty float nx\nproperty float ny\nproperty float nz\nproperty float f_dc_0\nproperty float f_dc_1\nproperty float f_dc_2\nproperty float f_rest_0\nproperty float f_rest_1\nproperty float f_rest_2\nproperty float f_rest_3\nproperty float f_rest_4\nproperty float f_rest_5\nproperty float f_rest_6\nproperty float f_rest_7\nproperty float f_rest_8\nproperty float f_rest_9\nproperty float f_rest_10\nproperty float f_rest_11\nproperty float f_rest_12\nproperty float f_rest_13\nproperty float f_rest_14\nproperty float f_rest_15\nproperty float f_rest_16\nproperty float f_rest_17\nproperty float f_rest_18\nproperty float f_rest_19\nproperty float f_rest_20\nproperty float f_rest_21\nproperty float f_rest_22\nproperty float f_rest_23\nproperty float f_rest_24\nproperty float f_rest_25\nproperty float f_rest_26\nproperty float f_rest_27\nproperty float f_rest_28\nproperty float f_rest_29\nproperty float f_rest_30\nproperty float f_rest_31\nproperty float f_rest_32\nproperty float f_rest_33\nproperty float f_rest_34\nproperty float f_rest_35\nproperty float f_rest_36\nproperty float f_rest_37\nproperty float f_rest_38\nproperty float f_rest_39\nproperty float f_rest_40\nproperty float f_rest_41\nproperty float f_rest_42\nproperty float f_rest_43\nproperty float f_rest_44\nproperty float opacity\nproperty float scale_0\nproperty float scale_1\nproperty float scale_2\nproperty float rot_0\nproperty float rot_1\nproperty float rot_2\nproperty float rot_3\nend_header\n"
+}
